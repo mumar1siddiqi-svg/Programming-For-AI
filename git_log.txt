@@ -1,8 +1,0 @@
-c384f1e  2026-12-13  Add results summary and Git section to notebook
-53bb120  2026-12-13  Add pattern/limitation analysis and two recommendations for the university
-b5c4f29  2026-12-13  Add evaluation: metrics, cross-validation, confusion matrix and model selection
-377981e  2026-12-13  Implement Decision Tree and Logistic Regression pipelines with imputing and scaling
-7a5fec8  2026-12-13  Add notebook: data loading, missing-value inspection, feature selection and train/test split
-ccadbb2  2026-12-13  Add synthetic dataset generator and generated CSV (300 records)
-dc5fd7e  2026-12-13  Initial project: add README and gitignore
-ed8fd84  2026-12-13  Initial commit
